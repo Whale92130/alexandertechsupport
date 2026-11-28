@@ -8,5 +8,6 @@ export function Header() {
 export function Footer() {
  return <footer className="site-footer"><div className="container">
   <div className="footer-top"><div className="footer-identity"><img className="footer-logo" src="/tech-support-logo.png" alt="" width={68} height={68} /><p className="footer-brand">Alexander Tech Support</p></div><a className="email-link" href={"mailto:" + EMAIL}><Mail size={23} aria-hidden="true" /><span>{EMAIL}</span></a></div>
+  <a className="privacy-footer-link" href="/app-privacy-policy">App Privacy Policy</a>
  </div></footer>;
 }

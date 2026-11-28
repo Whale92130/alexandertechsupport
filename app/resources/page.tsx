@@ -44,7 +44,7 @@ export default function Resources() {
      <a href="https://sdfutures.org/digital-skills-classes-1" className="button button-outline">View Class Schedule</a>
     </article>
    </div></section>
-   <section className="resource-section" id="android-app" aria-labelledby="app-heading"><h2 id="app-heading"><ShieldCheck aria-hidden="true" />Android Antivirus App</h2><div className="app-panel"><h3>Alex’s Phone Cleaner</h3><a href={APP_URL} className="button button-outline">View on Google Play</a></div></section>
+   <section className="resource-section" id="android-app" aria-labelledby="app-heading"><h2 id="app-heading"><ShieldCheck aria-hidden="true" />Android Antivirus App</h2><div className="app-panel"><h3>Alex’s Phone Cleaner</h3><div className="app-panel-actions"><a href={APP_URL} className="button button-outline">View on Google Play</a><a href="/app-privacy-policy">App Privacy Policy</a></div></div></section>
   </div>
  </main>;
 }

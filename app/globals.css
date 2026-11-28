@@ -94,3 +94,19 @@
 .back-home-bar{position:sticky;top:0;z-index:10;padding-block:12px;background:var(--card);border-bottom:1px solid var(--section-border)}
 .back-home-bar .button{min-height:48px;padding:10px 18px;font-size:1.125rem}
 .resource-section,#request-help{scroll-margin-top:80px}
+
+.privacy-policy{max-width:820px;padding-block:36px 56px}
+.privacy-policy h1{font-size:clamp(2rem,4vw,3rem)}
+.privacy-policy h2{font-size:1.5rem;letter-spacing:-.015em}
+.privacy-policy section{margin-top:32px}
+.privacy-policy p,.privacy-policy li{overflow-wrap:anywhere}
+.privacy-policy ul{padding-left:26px;margin:0 0 20px}
+.privacy-policy li+li{margin-top:12px}
+.privacy-policy-dates{display:flex;flex-wrap:wrap;gap:8px 24px;color:var(--muted-foreground)}
+.privacy-policy a{overflow-wrap:anywhere}
+.privacy-policy code{font-size:.95em;overflow-wrap:anywhere}
+.privacy-policy section p:last-child{margin-bottom:0}
+.privacy-footer-link{display:inline-flex;align-items:center;min-height:48px;font-size:1.125rem;margin-top:16px}
+.app-panel-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px}
+.app-panel-actions>a:not(.button){min-height:48px;display:inline-flex;align-items:center}
+@media(max-width:760px){.privacy-policy{padding-block:28px 40px}.app-panel-actions{width:100%}.app-panel-actions .button{width:100%}}
